@@ -1,0 +1,346 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body{
+    background-color: black;
+}
+.main{
+background-image: url('Assets/images/bg.jpg');
+background-position: center center ;
+height: 90vh;
+position: relative;
+background-repeat: no-repeat;
+background-size: cover;
+}
+.main .box{
+    height: 90vh;
+    width: 100%;
+    opacity: 0.7;
+    background-color: black;
+    position: absolute;
+    top: 0;
+}
+nav{
+    position: relative;
+    height: 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 75%;
+    margin: auto;
+}
+nav img{
+    color: white;
+    width: 100px;
+    height: 40px;
+    position: relative;
+    z-index: 10;
+    padding: 10px;
+}
+nav button{
+    z-index: 10;
+    position: relative;
+}
+.hero{
+    height: calc(100% - 10%);  /*iska parent ka 100 tha but we take 10% of navbar so it wass exceding so to stop we did that*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    font-size: larger;
+    font-weight: bolder;
+    gap: 12px;
+    padding: 0 15px;
+}
+.hero> :first-child{
+    font-weight: 900;
+    font-size: 34px;
+    text-align: center;
+}
+.hero> :nth-child(2){
+    font-weight: 100;
+    font-size: 20px;
+    text-align: center;
+}
+.hero> :nth-child(3){
+    font-weight: 100;
+    font-size: 16px;
+    text-align: center;
+}
+.tools{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.line{
+    width: 100%;
+    height: 4px;
+    background-color: rgb(62, 60, 60);
+    margin-top: 0;
+}
+.btn{
+    padding: 2px 10px;
+    font-weight: bold;
+    background-color: whitesmoke;
+    border: none;
+}
+.btn-lang{
+    border: none;
+    border-radius: 4px;
+}
+.btn-red-2{
+    background-color: red;
+    color: white;
+    border-radius: 4px;
+    height: 40px;
+    width: 160px;
+    font-size: 18px;
+}
+.btn-red-1{
+    background-color: red;
+    color: white;
+    border-radius: 4px;
+}
+.main input{
+    font-size: 20px;
+    border-radius: 2px;
+    padding: 10px  20px 10px 20px;
+    font-weight: bold;
+    background-color: rgba(53, 52, 52, 0.2);
+    height: 40px;
+    width: 300px;
+    color: wheat;
+}
+.icon-chev{
+    color: white;
+}
+section div{
+    color: white;
+}
+.sec-para{
+    color: white;
+    height: 50%;
+    width: 40%;
+    margin-right: 300px;
+    margin-top: 80px;
+    background-color: rgb(40, 40, 35);
+}
+.first-section{
+    /* background-color: yellow; */
+    height: 300px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+/* .first-section .text{
+    background-color: lightblue;
+} */
+.multimedia{
+    /* background-color: black; */
+    height: 300px;
+    position: relative;
+}
+.kantara{
+    height: 200px;
+    width: 350px;
+    margin-top: 50px;
+}
+.video1{
+    height: 180px;
+    width: 340px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin-top: 58px;
+    margin-left: 5px;
+}
+.text >h1{
+    color: white;
+    font-size: 35px;
+}
+.text >p{
+    font-size: 20px;
+    color:white
+}
+.second-section{
+    display: flex;
+}
+.second-section .kantara{
+    margin-left: 100px;
+}
+.second-section .video1{
+    margin-left: 100px;
+}
+.second-section  h1{
+    margin-left: 120px;
+    margin-top: 88px;
+}
+.second-section  p{
+    margin-left: 120px;
+}
+.faq{
+    background-color: black;
+    color: white;
+}
+.faq h2{
+    text-align: center;
+    padding: 28px;
+    font-size: 2.5rem;
+}
+.faq-box{
+    display: flex;
+    justify-content: space-between;
+    background-color: gray;
+    padding: 20px;
+    max-width: 60vw;
+    margin: 6px auto;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: all 1s ease-out;
+}
+.bi-plus-lg {
+  color: rgb(17, 16, 16); 
+  font-size: 20px;    
+  font-weight: 800;
+}
+
+.faq-box:hover{
+    background-color: rgb(95, 95, 95);
+}
+
+footer{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    max-height: 50vh;
+    margin: 10px 40px;
+    /* gap: 10px; */
+}
+.footer-item{
+    display: flex;
+    flex-direction: column;
+}
+
+
+@media(max-width : 480px){
+   
+
+
+.btn-red-2{
+    background-color: red;
+    color: white;
+    border-radius: 2px;
+    height: 40px;
+    width: 80px;
+    font-size: 12px;
+}
+.btn-red-1{
+    background-color: red;
+    color: white;
+    border-radius: 2px;
+}
+.main input{
+    font-size: 12px;
+    border-radius: 2px;
+    font-weight: bold;
+    background-color: rgba(53, 52, 52, 0.2);
+    height: 40px;
+    width: 200px;
+}
+.first-section{
+    height: 300px;
+    width: 100%;
+    display: flex;
+    /* justify-content: space-around;
+    align-items: center;  */
+    flex-direction: column;
+}
+.text >h1{
+    padding: 25px 0px 0px 2px;
+    font-size: 15px;
+}
+.text >p{
+    font-size: 10px;
+    padding: 3px;
+}
+.multimedia{
+    height: 150px;
+    position: relative;
+}
+.kantara{
+    height: 145px;
+    width: 250px;
+    margin-top: 1px;
+    margin-bottom: 25px;
+}
+.video1{
+    height: 130px;
+    width: 250px;
+    position: absolute;
+    /* top: 0;
+    left: 0; */
+    margin-top: 8px;
+    margin-left: 0px;
+}
+.second-section{
+    height: 300px;
+    width: 100%;
+    display: flex;
+    flex-direction: column-reverse;
+}
+.second-section .text{
+    position: relative;
+    height: 50%;
+}
+.second-section .text >h1{
+    font-size: 15px;
+    position: absolute;
+    margin-top: 2px;
+    margin-left: 47px;
+    
+}
+.second-section .text >p{
+    font-size: 10px;
+    margin-top: 50px;
+    margin-left: 47px;
+}
+
+.second-section .multimedia{
+    height: 50%;
+    position: relative;
+}
+.second-section .kantara{
+    /* height: 145px;
+    width: 250px;
+    margin-top: 1px; */
+    height: 145px;
+    width: 250px;
+    margin-top: 1px;
+    margin-bottom: 25px;
+}
+.second-section .video1{
+   margin-left: 100px;
+     height: 130px;
+    width: 250px;
+    position: absolute;
+    margin-top: 8px;
+}
+footer{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    max-width: 50vw;
+    margin: auto;
+}
+.footer-item{
+    display: flex;
+    flex-direction: column;
+}
+
+}
